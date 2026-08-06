@@ -1,0 +1,10 @@
+# AI Doc Parser — 外部依赖
+# 核心模块 doc_parser.py 零依赖（纯标准库）
+# 以下为适配器依赖，按需安装：
+
+# FastAPI 适配器
+# fastapi
+# python-multipart
+
+# Flask 适配器
+# flask
